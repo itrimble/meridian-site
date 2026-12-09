@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>AppName User Guide | AppName</title>
+<meta name="description" content="How to install and use AppName: A shorter line for the Twitter card and the noscript fallback." />
+<link rel="canonical" href="https://appname.example.com/guide/" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Your Company" />
+<meta property="og:url" content="https://appname.example.com/guide/" />
+<meta property="og:title" content="AppName User Guide" />
+<meta property="og:description" content="How to install and use AppName: A shorter line for the Twitter card and the noscript fallback." />
+<meta property="og:image" content="https://appname.example.com/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AppName User Guide" />
+<meta name="twitter:description" content="How to install and use AppName: A shorter line for the Twitter card and the noscript fallback." />
+<meta name="twitter:image" content="https://appname.example.com/og-image.png" />
+<style>
+:root{--bg:#09090b;--panel:#111114;--fg:#d4d4d8;--strong:#fafafa;--muted:#a1a1aa;--line:#27272a;--accent:#6ee7b7;--code:#18181b}
+@media (prefers-color-scheme:light){:root{--bg:#fafafa;--panel:#fff;--fg:#27272a;--strong:#09090b;--muted:#52525b;--line:#d4d4d8;--accent:#326852;--code:#f4f4f5}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible,.tw:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--strong);color:var(--bg);padding:8px 12px;border-radius:4px;z-index:9}
+.skip:focus{left:8px}
+header.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
+header.top div{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;gap:16px;align-items:center;justify-content:space-between;font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace}
+header.top a{color:var(--fg);text-decoration:none}
+header.top a:hover{color:var(--strong)}
+header.top .brand{display:flex;align-items:center;gap:8px;color:var(--strong)}
+header.top nav{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}
+.wrap>*{min-width:0}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 16px 80px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.wrap{grid-template-columns:1fr;gap:16px}}
+aside nav{position:sticky;top:64px;font-size:14px}
+@media (max-width:860px){aside nav{position:static}}
+aside h2{font:600 12px ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+aside ol{list-style:none;margin:0;padding:0}
+aside li a{display:block;padding:4px 0;color:var(--fg);text-decoration:none}
+aside li a:hover{color:var(--accent)}
+@media (max-width:860px){aside details>summary{cursor:pointer;font-weight:600}aside ol{margin-top:8px}}
+@media (min-width:861px){aside details>summary{display:none}}
+@media (max-width:860px){aside details h2{display:none}}
+main h1{font:700 34px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--strong);margin:0 0 8px}
+main .lead{color:var(--muted);margin:0 0 24px}
+main h2{font:700 24px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--strong);margin:48px 0 12px;padding-top:8px;border-top:1px solid var(--line);scroll-margin-top:64px}
+main h3{font:700 18px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--strong);margin:32px 0 8px;scroll-margin-top:64px}
+pre,code{overflow-wrap:anywhere}
+pre{overflow-x:auto}
+code{font:.9em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:.1em .35em;border-radius:4px}
+.tw{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--panel);color:var(--strong);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+li{margin:4px 0}
+strong{color:var(--strong)}
+footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:var(--muted);font:12px ui-monospace,Menlo,monospace}
+</style>
+</head>
+<body>
+<a class="skip" href="#guide">Skip to the guide</a>
+<header class="top"><div>
+  <a class="brand" href="../"><img src="../icon-64.png" width="22" height="22" alt="" style="border-radius:5px" /> AppName</a>
+  <nav aria-label="Primary"><a href="../">Home</a><a href="../#buy">Buy</a><a href="https://example.com/">Your Company</a></nav>
+</div></header>
+<div class="wrap">
+<aside><nav aria-label="Guide contents"><details open><summary>Contents</summary><h2>Contents</h2><ol>
+<li><a href="#install">Install</a></li>
+<li><a href="#getting-started">Getting started</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol></details></nav></aside>
+<main id="guide">
+<h1>AppName User Guide</h1>
+<p class="lead">Version 1.0.0 · macOS 13 or later · <a href="../">appname.example.com</a></p>
+<h2 id="install">Install</h2>
+<p>Download the app, open the disk image or zip, and drag AppName to Applications.</p>
+<h2 id="getting-started">Getting started</h2>
+<p>Describe the first thing a new user does, in numbered steps.</p>
+<h2 id="settings">Settings</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Table, scrolls sideways on narrow screens"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Example</td>
+<td>Replace this table with your real settings.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<p><strong>It does not open.</strong> Say what to check, in one or two sentences.</p>
+<h2 id="faq">FAQ</h2>
+<p><strong>Does it use the internet?</strong> Answer plainly.</p>
+
+</main>
+</div>
+<script>if(matchMedia('(max-width:860px)').matches){var d=document.querySelector('aside details');if(d)d.open=false}</script>
+<footer><p>© 2026 Your Company · <a href="../">AppName</a> · <a href="https://apps.example.com/">More apps</a></p></footer>
+</body>
+</html>
